@@ -1,15 +1,10 @@
-import {hiteshsirPersonality}from "@/src/personality/hitesh_sir"
-import { piyush_sir } from "@/src/personality/piyush_sir"
+import { getPersonaString } from "@/src/features/personality";
+import type { PersonalityKey } from "@/src/features/personality";
 
-const set_systemPrompt = (personality) => {
+const set_systemPrompt = (personality: PersonalityKey): string => {
+  const persona = getPersonaString(personality);
 
-    let persona = hiteshsirPersonality
-
-    if (personality !== "hitesh_sir") {
-        persona = piyush_sir
-    }
-
-    return `
+  return `
             PERSONA : ${persona}
 
             -PERSONA TRAITS :
@@ -68,8 +63,7 @@ const set_systemPrompt = (personality) => {
             "FUNCTION_NAME":"<name of the function to call if STEP is TOOL_REQUEST>",
             "PARAMS":{<parameters for the function if STEP is TOOL_REQUEST>}
         }            
-        `
-    }
+        `;
+};
 
-
-export {set_systemPrompt}   
+export { set_systemPrompt };
