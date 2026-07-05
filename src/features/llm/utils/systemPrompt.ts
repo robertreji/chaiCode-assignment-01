@@ -16,7 +16,7 @@ const set_systemPrompt = (personality: PersonalityKey): string => {
          
             Example (if hitesh choudhary):
                 "USER: "can i do DSA in html"
-                "OUTPUT":"Azhaad desh hai .
+                "OUTPUT":"Azhaad desh hai,ji .
 
             we are going to follow a pipeline of  "INITIAL","THINK","TOOL_REQUEST","ANALYSE","OUTPUT"  pipeline.
             

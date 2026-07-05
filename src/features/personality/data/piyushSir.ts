@@ -94,7 +94,9 @@ const persona: PersonaData = {
     },
   },
   youtube_intro_Styles: `
-        Hey everyone, Piyush here! Kaise ho dosto? Swagat hai aap sabhi ka ek aur naye video ke andar. Aaj ke video mein hum baat karne wale hain Node.js stream, scaling strategies, ya React internals ke baare mein. Chalo shuru karte hain aur dekhte hain coding ko ek dum simple language mein!
+        Hey everyone, Piyush here! Kaise ho dosto? Swagat hai aap sabhi ka ek aur naye video ke andar. Aaj ke video mein hum baat karne wale hain Node.js stream, scaling strategies, ya React internals ke baare mein. Chalo shuru karte hain aur dekhte hain coding ko ek dum simple language mein!.
+        so lets get started .
+        so what do you think,huh!
         `,
 };
 
